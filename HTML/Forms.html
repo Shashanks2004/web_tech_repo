@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1>Forms</h1>
+
+    <!-- 
+        input tag : is of inline level , it is used to take user input  
+        default type of input is text 
+         input tag is unpaired tag
+    -->
+
+    <!-- 
+        form tag : is used to create forms in a website
+        it is an paired tag  
+    -->
+
+    <!-- 
+        label tag : is used to give an lable for input field 
+        it is a paired tag and it is an inline level element
+    -->
+
+    <!-- 
+        name : attribute is used to send data to backend as well as for naming purpose  
+        placeholder : attribute is used to display details related to input field
+        type : attriibute is used to specify what type of input we have to consider
+        pattern : attribute is used to specify condition for number logic    
+        min : attribute is used to specify minimum nnumber and it works only in number input field and range input field
+        max : attribute is used to specify maximum nnumber and it works only in number input field and range input field
+        value : attribute is used to specify a default value before any details enter like in range 0-99 to specify and it is used specify "name"
+    -->
+    <form>
+        <label>User Name:</label>
+        <input type="text" name="fname" placeholder="Enter First Name">
+        <input type="text" name="lname" placeholder="Enter Last Name">
+        <br><br>
+
+        <label>Email ID :</label>
+        <input type="mail" name="mail" placeholder="Enter Email Address">
+        <label for="">Password :</label>
+        <input type="password" name="pswd">
+        <br><br>
+
+        <label>Contact Number</label>
+        <input type="tel" name="phno" placeholder="Enter contact number" pattern="[6-9]{1}[0-9]{9}">
+        <input type="url" name="url" placeholder="Enter website address" >
+        <input type="search" placeholder="Enter something...!" name="search">
+        <br>
+        <br>
+
+        <label>Age :</label>
+        <input type="number" name="age" placeholder="0" min="0" max="99">
+        <input type="range" name="range" min="0" max="99" value="49">
+
+        <br><br>
+
+        <input type="submit" value="register">
+    </form>
+</body>
+</html>
