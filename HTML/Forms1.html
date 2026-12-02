@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form1</title>
+</head>
+<body>
+    <form action="">
+        <table border="2" cellpadding="10" align="center">
+            <tr>
+                <th>Sl.no</th>
+                <th>Input type</th>
+                <th>example</th>
+            </tr>
+            <tr>
+                <th>1.</th>
+                <td>type="text"</td>
+                <td><input type="text" name="text" placeholder="Enter something...!"></td>
+            </tr>
+            <tr>
+                <th>2.</th>
+                <td>type="mail"</td>
+                <td><input type="mail" name="mail" placeholder="Enter mail ID"></td>
+            </tr>
+            <tr>
+                <th>3.</th>
+                <td>type="password"</td>
+                <td><input type="password" name="pswd" placeholder="Enter password..."></td>
+            </tr>
+            <tr>
+                <th>4.</th>
+                <td>type="tel"</td>
+                <td><input type="tel" name="phno" placeholder="Enter phno.." pattern="[6-9]{1}[0-9]{9}"></td>
+            </tr>
+            <tr>
+                <th>5.</th>
+                <td>type="url"</td>
+                <td><input type="url" name="url" placeholder="Enter url"></td>
+            </tr>
+            <tr>
+                <th>6.</th>
+                <td>type="search"</td>
+                <td><input type="search" name="search" placeholder="Enter something"></td>
+            </tr>
+            <tr>
+                <th>7.</th>
+                <td>type="number"</td>
+                <td><input type="number" name="age" placeholder="0" min="0" max="99"></td>
+            </tr>
+            <tr>
+                <th>8.</th>
+                <td>type="range"</td>
+                <td><input type="range" name="range" min="0" max="99" value="0"></td>
+            </tr>
+            <tr>
+                <th>9.</th>
+                <td>type="radio"</td>
+                <td>
+                    <label for="m">Male</label>
+                    <input type="radio" name="gender" value="male" id="m" >
+                    <label for="f">Female</label>
+                    <input type="radio" name="gender" value="female" id="f" >
+                    <label for="o">Others</label>
+                    <input type="radio" name="gender" value="others" id="0" >
+                </td>
+            </tr>
+            <tr>
+                <th>10.</th>
+                <td>type="checkbox"</td>
+                <td>
+                    <label for="E">English</label>
+                    <input type="checkbox" name="lang" id="E" >
+                    <label for="K">Kannada</label>
+                    <input type="checkbox" name="lang" id="K">
+                    <label for="H">Hindi</label>
+                    <input type="checkbox" name="lang" id="H">
+                </td>
+            </tr>
+            <tr>
+               <th>11.</th>
+               <td>type="date"</td>
+               <td><input type="date" name="date" min="2026-01-01" max="2026-12-31"></td>
+            </tr>
+            <tr>
+                <th>12.</th>
+                <td>type="time"</td>
+                <td><input type="time" name="time" ></td>
+            </tr>
+            <tr>
+                <th>13.</th>
+                <td>type="datetime-local"</td>
+                <td><input type="datetime-local" name="dt" ></td>
+            </tr>
+            <tr>
+                <th>14.</th>
+                <td>type="month"</td>
+                <td><input type="month" name="mnth" ></td>
+            </tr>
+            <tr>
+                <th>15.</th>
+                <td>type="week"</td>
+                <td><input type="week" name="week" ></td>
+            </tr>
+            <tr>
+                <th>16.</th>
+                <td>type="file"</td>
+                <td><input type="file" name="file"></td>
+            </tr>
+            <tr>
+                <th>17.</th>
+                <td>type="color"</td>
+                <td><input type="color" name="color"></td>
+            </tr>
+            <tr>
+                <th>18.</th>
+                <td>textarea name=" "</td>
+                <td><textarea name="msz" placeholder="Comment Box"></textarea></td>
+            </tr>
+            <tr>
+                <th>19.</th>
+                <td>type="hidden"</td>
+                <td><input type="hidden" name="hidden"></td>
+            </tr>
+            <tr>
+                <th>20.</th>
+                <td>select name=" "</td>
+                <td>
+                   <select name="place">
+                       <option value="ban">Bangalore</option>
+                       <option value="mys" selected>Mysore</option>
+                       <option value="goa">Goa</option>
+                       <option value="hyd" disabled>Hyderabad</option>
+                       <option value="mum">Mumbai</option>
+                   </select> 
+                </td>
+            </tr>
+            <tr>
+                <td colspan="3" align="center"><input type="submit" name="submit"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
