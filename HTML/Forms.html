@@ -33,28 +33,96 @@
         max : attribute is used to specify maximum nnumber and it works only in number input field and range input field
         value : attribute is used to specify a default value before any details enter like in range 0-99 to specify and it is used specify "name"
     -->
-    <form>
+
+    <form method="post" action="./MediaTags.html" target="_blank">
+        <fieldset align="center">
+            <legend>Login Details :</legend>
         <label>User Name:</label>
-        <input type="text" name="fname" placeholder="Enter First Name">
+        <input type="text" name="fname" placeholder="Enter First Name" required>
         <input type="text" name="lname" placeholder="Enter Last Name">
+
         <br><br>
 
         <label>Email ID :</label>
         <input type="mail" name="mail" placeholder="Enter Email Address">
         <label for="">Password :</label>
         <input type="password" name="pswd">
+        </fieldset>
+ 
         <br><br>
 
         <label>Contact Number</label>
         <input type="tel" name="phno" placeholder="Enter contact number" pattern="[6-9]{1}[0-9]{9}">
         <input type="url" name="url" placeholder="Enter website address" >
         <input type="search" placeholder="Enter something...!" name="search">
-        <br>
-        <br>
+
+        <br><br>
 
         <label>Age :</label>
         <input type="number" name="age" placeholder="0" min="0" max="99">
-        <input type="range" name="range" min="0" max="99" value="49">
+        <input type="range" name="range" min="0" max="99" value="99">
+
+        <br><br>
+
+        <label for="">Gender : </label>
+        <label for="m">Male</label>
+        <input type="radio" name="gender" value="male" id="m" checked>
+        <label for="f">Female</label>
+        <input type="radio" name="gender" value="female" id="f">
+        <label for="o">Others</label>
+        <input type="radio" name="gender" value="others" id="o" disabled>
+
+        <br><br>
+
+        <!-- 
+             for radio type name value is mandatory 
+             if we want only one value to be selected in radio type we have to give " name " attribute of all radio type should be same 
+             and this is applicable only in radio type
+             we can select text and that text related radio will be selected automatically with the help " id " attribute and the value of id should be in label tag with " for " 
+        -->
+
+        <label for="">Languages : </label>
+        <label for="E">English</label>
+        <input type="checkbox" name="lang" id="E" checked>
+        <label for="K">Kannada</label>
+        <input type="checkbox" name="lang" id="K">
+        <label for="H">Hindi</label>
+        <input type="checkbox" name="lang" id="H">
+
+        <br><br>
+
+        <label for="">Places</label>
+        <select name="place">
+            <option value="ban">Bangalore</option>
+            <option value="mys" selected>Mysore</option>
+            <option value="goa">Goa</option>
+            <option value="hyd" disabled>Hyderabad</option>
+            <option value="mum">Mumbai</option>
+        </select>
+
+        <br><br>
+
+        <label for="">Date & Time : </label>
+        <input type="date" name="date" min="2026-01-01" max="2026-12-31">
+        <input type="time" name="time" id="">
+        <input type="datetime-local" name="dt" id="">
+        <input type="month" name="mnth" id="">
+        <input type="week" name="week" id="">
+
+        <br><br>
+
+        <label for="">Documents : </label>
+        <input type="file" name="file" id="">
+
+        <br><br>
+
+        <label for="">Color : </label>
+        <input type="color" name="color" id="">
+
+        <br><br>
+
+        <label for="">TextArea : </label>
+        <textarea name="msz" placeholder="Comment Box"></textarea>
 
         <br><br>
 
