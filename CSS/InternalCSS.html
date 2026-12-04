@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal CSS</title>
+    <style>
+        /* Elemenet selector */
+        h2{
+            color: cadetblue;
+            text-align: center;
+        }
+
+        /* ID selector */
+        #abc{
+            color: hotpink;     
+            background-color: aqua;   
+        }
+
+        /* Class selector */
+        .xyz{
+            color: beige;
+            background-color: black;
+        }
+
+        /* Grouping selector */
+        h3,#xyz{
+            font-style: italic;
+            background-color: blanchedalmond;
+        }
+
+        /* Attribute selector */
+        input{
+            background-color: red;
+        }
+
+        input[type="password"]{
+            background-color: aliceblue;
+        }
+
+        /* Universal selector*/
+        *{
+            border-style:solid ;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center;"><u>Internal CSS</u></h1>
+
+    <h2>
+        Welcome to the world of CSS
+    </h2>
+
+    <h2>
+        CSS is easy to learn as far many says......
+    </h2>
+
+    <h2 id="abc">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quas laudantium, et dolor, deserunt minus corrupti ab ea nisi eum maiores possimus animi natus quia sunt. Eveniet sunt earum doloribus, voluptate explicabo reiciendis itaque aliquam? Sint, voluptatem distinctio aspernatur illo quod sit! Quos, corrupti! Iusto praesentium et facere beatae repellat nemo odio ipsa. Doloremque, cupiditate magnam. Hic aliquam explicabo animi ratione. Quaerat magni reiciendis deserunt, optio blanditiis impedit corrupti omnis nemo consequuntur dolorem, aperiam doloremque unde maxime, tempora a pariatur possimus. Minus aut at molestias quo soluta iste ipsa fuga qui accusamus doloremque totam mollitia reiciendis, alias deserunt ad delectus animi.
+    </h2>
+
+    <h3>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim ullam in necessitatibus repellat veritatis laborum hic minima aliquid! Quasi iusto laborum soluta tempore nam deserunt voluptatum debitis exercitationem voluptas voluptate animi, ullam vitae eius dolor est laudantium, amet officia eaque! Ea vitae voluptas officiis, rem perspiciatis incidunt voluptatibus! Consequuntur molestiae accusantium blanditiis necessitatibus praesentium consectetur voluptate qui ea repellat iure cumque hic quidem nesciunt, explicabo labore sit mollitia tempore magnam nulla quod. Rem, ut nulla?
+    </h3>
+
+    <h2 class="xyz">
+        Class element
+    </h2>
+
+    <h3 id="xyz">
+        Grouping selector
+    </h3>
+
+    <input type="text" placeholder="Enter text">
+    <input type="password" placeholder="Enter Password" >
+    <input type="tel" placeholder="Enter Phno">
+</body>
+</html>
