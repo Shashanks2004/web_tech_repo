@@ -1,0 +1,66 @@
+h1{
+    text-align: center;
+
+    text-decoration-line:underline ;
+    /* underline / overline / line-through */
+
+    /* without text-decoration-line: we cannot use below 3 properties */
+
+    text-decoration-style: wavy;
+    /* solid(default) / dashed / dotted / double / wavy */
+
+    text-decoration-thickness: 5px ;
+
+    text-decoration-color:skyblue ;
+
+    letter-spacing: 5px;
+
+    text-shadow: 5px 5px 5px gray;
+    /* 
+       text-shadow : x-axis y-axis blur color
+       first value :x-axis / second value : y-axis / third value : blur / fourth value : color 
+    */
+}
+
+#para{
+    text-align: justify;
+    /* left(default) / center / right /justify */
+
+    text-decoration: overline dotted 5px blueviolet ;
+    /* underline / overline */
+
+    text-transform: capitalize;
+    /* capitalize / uppercase / lowercase */
+
+    text-indent: 100px;
+    /* It is used to give space in the beginning of the para */
+
+    line-height: 30px;
+
+    word-spacing:30px;
+}
+
+#font{
+    font-size: 20px;
+    /* large / x-large /small / x-small / value px */
+
+    font-weight: bold;
+    /* used to bold the text */
+
+    font-family: cursive;
+    /* text families like times new roman, sans-serif */
+
+    font-style:italic;
+    /* used for italics */
+
+    font-variant:small-caps;
+    /* small-caps : used to convert lowercase letters to uppercase of same height as uppercase */
+}
+
+h2{
+   text-align: center;
+   font-size: 100px;
+   background:url('./images/Baaaa.jpg') no-repeat center/cover;
+   color: transparent;
+   background-clip: text;
+}
