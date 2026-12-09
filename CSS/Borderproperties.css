@@ -1,0 +1,110 @@
+#but{
+    border: double red 10px; 
+    /* border : style color size */
+    /* border : solid / dotted / dashed / double / ridge / groove */
+}
+
+#but2{
+    border-bottom:solid red 1px; 
+    border-top: riged blue 10px;
+    border-left:groove pink 10px;
+     border-right: dotted navajowhite 10px; 
+}
+
+#but3{
+     border-block: ridge red 10px;
+    border-inline: double blue 10px;
+}
+
+h1{
+    text-align: center;
+    font-family: cursive;
+    text-transform: capitalize;
+    color: brown;
+    background-color: antiquewhite;
+    border: dashed black 10px;
+}
+
+.main{
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+    border-radius: 50% 50% 50% 50%;
+}
+.mm{
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+    border-radius: 50% 50% 0% 50%;
+}
+.mn{
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+    border-radius: 50% 50% 0% 0%;
+}
+.mo{
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+    border-radius: 50% 0% 0% 0%;
+}
+
+/* border- radius : 50% --- all sides 
+   border- radius : 50% 50% --- TL/BR TR/BL 
+   border- radius : 50% 50% 50% --- TL TR/BL BR 
+   border- radius : 50% 50% 50% 50% --- TL TR BR BL */
+
+.container{
+    background-color: green;
+    height: 100px;
+    width: 100px;
+    border-radius: 100% 0% 100% 0%;
+}
+
+.con{
+    background-color: green;
+    height: 100px;
+    width: 100px;
+    border-radius: 0% 100% 0% 100%;
+}
+
+.oval{
+    background-color: orange;
+    height: 200px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.triangle{
+    border-top: 100px ridge transparent;
+    border-bottom: 100px ridge green;
+    border-left: 100px ridge transparent;
+    border-right: 100px ridge transparent;
+    width: 0%;
+}
+
+#row1{
+    background-color: green;
+    height: 100px;
+    width: 100px;
+    border-radius: 0% 100% 0% 100%;
+}
+#row2{
+    background-color: green;
+    height: 100px;
+    width: 100px;
+    border-radius: 100% 0% 100% 0%;
+}
+#row3{
+    background-color: green;
+    height: 100px;
+    width: 100px;
+    border-radius: 100% 0% 100% 0%;
+}
+#row4{
+    background-color: green;
+    height: 100px;
+    width: 100px;
+    border-radius: 0% 100% 0% 100%;
+}
