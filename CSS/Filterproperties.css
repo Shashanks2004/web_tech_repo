@@ -1,0 +1,11 @@
+img[alt="no image"]{
+    /* 
+    filter: blur(10%);
+    filter: brightness(115%);
+    filter: contrast(90%); 
+    */
+    filter: saturate(200%);
+    box-shadow: 10px 10px 0px red;
+    width: 650px;
+    height: 450px;
+}
