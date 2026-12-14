@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#kya{
+    background-color: aquamarine;
+    color: azure;
+    display: inline;
+    height: 100px;
+    width:100px;
+}
+
+#zzz{
+    display: block;
+    height: 100px;
+    width:100px;
+}
+
+#kuch{
+    background-color: aquamarine;
+    color: azure;
+    display: inline-block;
+    height: 200px;
+    width:100px;
+}
+
+.parent{
+    background-color: blue;
+    color:chocolate;
+    justify-content: center;
+    align-items: center;
+    column-gap : 10px;
+    display: flex;
+    height: 100px;
+
+    .class{
+        background-color: bisque;
+        color: white;
+        padding: 20px;
+    }
+}
