@@ -41,3 +41,23 @@
         padding: 20px;
     }
 }
+
+.parents{
+    background-color: blue;
+    color:chocolate;
+    justify-content: center;
+    align-items: center;
+    column-gap : 30px;
+    display: flex;
+    height: 100px;
+
+    .child{
+        background-color: bisque;
+        color: white;
+        padding: 20px;
+
+        img[alt="noimage"]{
+            height: 50px;
+        }
+    }
+}
