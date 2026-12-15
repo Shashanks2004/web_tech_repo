@@ -26,6 +26,7 @@
     width:100px;
 }
 
+/* for display flex */
 .parent{
     background-color: blue;
     color:chocolate;
@@ -42,14 +43,13 @@
     }
 }
 
+/* for assignment */
 .parents{
-    background-color: blue;
-    color:chocolate;
+    display: flex;
     justify-content: center;
     align-items: center;
     column-gap : 30px;
-    display: flex;
-    height: 100px;
+    height: 300px;
 
     .child{
         background-color: bisque;
@@ -57,7 +57,22 @@
         padding: 20px;
 
         img[alt="noimage"]{
-            height: 50px;
+            height: 100px;
         }
+    }
+}
+
+/* For display grid */
+.grid{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: center;
+    align-items: center;
+    column-gap: 40px;
+    background-color: beige;
+    height: 100px;
+    .grid6{
+        background-color: blueviolet;
+        color: aliceblue;
     }
 }
