@@ -1,0 +1,44 @@
+*{
+    margin:0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.circle{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: blueviolet;
+    position: fixed;
+    right: 20px;
+}
+
+.square{
+    height: 100px;
+    width: 100px;
+    border-radius: 0 0 0 0 ;
+    background-color: antiquewhite;
+    position: sticky;
+    top: 30px ;
+}
+
+.oval{
+    height: 150px;
+    width: 100px;
+    border-radius: 50% ;
+    background-color: burlywood;
+    position: relative ;
+    bottom: 100px;
+    top: 100px;
+    left: 100px;
+    right: 20px;
+}
+
+.leaf{
+    height: 100px;
+    width: 100px;
+    border-radius: 100% 0% 100% 0% ;
+    background-color:green;
+    position: absolute;
+    bottom: 50px;
+}

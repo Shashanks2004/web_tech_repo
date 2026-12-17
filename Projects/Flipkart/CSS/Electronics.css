@@ -1,0 +1,21 @@
+*{
+    margin:0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.ElectrnoicDevices{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-content: center;
+    align-items: center;
+    column-gap: 20px;
+
+    .devices{
+        img[alt="noimage"]{
+            height: 200px;
+            width: 200px;
+            border-radius: 15%;
+        }
+    }
+}
