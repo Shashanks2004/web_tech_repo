@@ -2,7 +2,34 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    background-color: black;
+    font-family: sans-serif;
+}
+
+.image{
+    color: white;
+    align-content: center;
+    text-align: center;
+    height: 100vh;
+    line-height: 90px;
+    background-image:linear-gradient(to bottom, rgba(0,0,0,0.9),rgba(0,0,0,0.7)), url(./knightbyte/Kbimage.jpg) ;
+    background-position: center ;
+    background-size:cover ;
+    background-repeat: no-repeat ;
+
+    #h4{
+        font-size: 15px;
+    }
+
+    #h1{
+        font-size: 100px;
+    }
+
+    #h11{
+        font-size: 100px;
+        color: rgb(184, 22, 60);
+    }
+
+
 }
 
 .parent{
@@ -10,12 +37,13 @@
     grid-template-columns: auto auto auto;
     justify-content: center;
     align-items: center;
-    column-gap: 20px;
+    column-gap: 50px;
+    row-gap: 30px;
 
     .child{
         img[alt="noimage"]{
-            height: 200px;
-            width: 200px;
+            height: 400px;
+            width: 300px;
             border-radius: 15%;
         }
     }

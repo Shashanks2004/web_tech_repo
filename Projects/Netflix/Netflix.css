@@ -2,9 +2,81 @@
     margin: 0%;
     padding: 0;
     box-sizing: border-box;
-    background-color: black;
-    /* background-image: url(./images/netflix/ImageOver.jpeg); */
+    /* font-family: sans-serif; */
 }
+
+ html{
+            scroll-behavior: smooth;
+}
+
+.main{
+    color: White;
+    align-content: center;
+    text-align: center;
+    height: 90vh;
+    line-height: 40px;
+    background-image: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url(./netflix/ImageOver.jpeg);
+    background-position:center ;
+    background-size:cover ;
+    background-repeat: no-repeat ;
+
+    img[alt="noo"]{
+        height: 100px;
+        width: 250px;
+        position: absolute;
+        left : 10px;
+        top: 5px;
+    }
+
+    #select{
+        height: 25px;
+        width: 90px;
+        font-size: large;
+        position: absolute;
+        right: 10px;
+        top: 5px;
+    }
+    
+    #h1{
+        font-size: 55px;
+    }
+
+    #h4{
+        font-size: 20px;
+    }
+
+    #p{
+        font-size: 20px;
+    }
+
+    input[type="email"]{
+        height: 50px;
+        width: 400px;
+        font-size: 20px;
+        color: white;
+        background-color: transparent;
+        padding: 20px;
+        border: transparent;
+        border: white;
+        /* border-radius: 5%; */
+    }
+
+    #but{
+        height: 50px;
+        width: 250px;
+        background-color: red;
+        color: white;
+        font-size: 20px;
+        font-family:'Times New Roman', Times, serif;
+        border: none;
+        border-radius: 3%;
+        text-align: left;
+        padding: 10px;
+    }
+
+}
+
+
 
 #Trend{
     background-color:black;
