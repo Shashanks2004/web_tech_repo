@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Sigin{
+    background: linear-gradient(to bottom, rgba(119, 9, 9, 0.859), rgba(107, 12, 12, 0.667));
+    height: 100vh;
+    align-content: center;
+    text-align: center;
+    color: white;
+    font-family: sans-serif;
+    line-height: 30px;
+
+    .child1{
+        height: 20vh;
+        img[alt="noo"]{
+        height: 100px;
+        width: 250px;
+        position: absolute;
+        left : 10px;
+        top: 5px;
+        background-color: transparent;
+    }
+    }
+
+    .child{
+        height: 80vh;
+        height: 100%;
+        width: 100%;
+        align-content: start;
+        text-align: center;
+        h1{
+           font-size: 30px;
+           position: absolute;
+           right: 50%;
+        }
+
+    }
+
+
+}
