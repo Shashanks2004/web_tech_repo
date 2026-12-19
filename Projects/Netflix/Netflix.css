@@ -3,6 +3,7 @@
     padding: 0;
     box-sizing: border-box;
     /* font-family: sans-serif; */
+    background-color: black;
 }
 
  html{
@@ -13,12 +14,13 @@
     color: White;
     align-content: center;
     text-align: center;
-    height: 90vh;
-    line-height: 40px;
+    height: 100vh;
+    line-height: 50px;
     background-image: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url(./netflix/ImageOver.jpeg);
     background-position:center ;
     background-size:cover ;
     background-repeat: no-repeat ;
+    background-color: transparent;
 
     img[alt="noo"]{
         height: 100px;
@@ -26,6 +28,7 @@
         position: absolute;
         left : 10px;
         top: 5px;
+        background-color: transparent;
     }
 
     #select{
@@ -35,18 +38,26 @@
         position: absolute;
         right: 10px;
         top: 5px;
+        background-color: transparent;
     }
     
     #h1{
         font-size: 55px;
+        background-color: transparent;
     }
 
     #h4{
         font-size: 20px;
+        background-color: transparent;
     }
 
     #p{
         font-size: 20px;
+        background-color: transparent;
+    }
+
+    form{
+        background-color: transparent;
     }
 
     input[type="email"]{
@@ -72,6 +83,7 @@
         border-radius: 3%;
         text-align: left;
         padding: 10px;
+        /* background-color: transparent; */
     }
 
 }
@@ -79,15 +91,21 @@
 
 
 #Trend{
-    background-color:black;
+    font-family: 'Times New Roman', Times, serif;
     color: white;
+    position: relative ;
+    top: 20px;
+    left: 60px;
 }
+
 .parent{
     display: flex;
-    justify-content: space-evenly;
+    justify-content: center;
     align-items: center;
-    column-gap : 30px;
-    height: 300px;
+    column-gap : 20px;
+    align-content: center;
+    text-align: center;
+    height: 50vh;
     background-color: black;
 
     .images{
@@ -96,4 +114,51 @@
             width: 100px;
         }
     }
+}
+
+.more{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap : 20px;
+    color: white;
+    align-content: center;
+    text-align: center;
+    height: 50vh;
+    background-color: black;
+    /* background: linear-gradient(to bottom,rgba(11, 11, 65, 0.471),rgba(5, 5, 73, 0.455)); */
+
+    .morereason{
+        height: 70%;
+        width: 20%;
+        padding-top: 20px;
+        padding-left: 20px;
+        align-content: top;
+        text-align:start;
+        border-radius: 5%;
+         background: linear-gradient(to bottom,rgba(170, 0, 255, 0.529),rgba(119, 0, 255, 0.223));
+    }
+
+    h2{
+        line-height: 20px;
+        background-color: transparent;
+    }
+
+    p{
+        line-height: 20px;
+        background-color: transparent;
+    }
+
+    img[alt="icon"]{
+        height: 30px;
+        filter: contrast(6);
+    }
+}
+
+#moreh1{
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    position: relative ;
+    top: 20px;
+    left: 60px;
 }
