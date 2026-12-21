@@ -3,6 +3,73 @@
     padding: 0;
     box-sizing: border-box;
     font-family: sans-serif;
+    background-color: black;
+}
+
+nav{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0px;
+    column-gap: 30px;
+    background-color: linear-gradent(to bottom,rgba(0, 0, 0, 0.315),rgba(0, 0, 0, 0.315)) ;
+    color: white;
+    height: 14vh;
+
+    img[alt="logo"]{
+        height: 50px;
+        width: 50px;
+        position: absolute;
+        left: 160px;
+        top: 25px;
+    }
+
+    h1{
+        position: absolute;
+        left:230px;
+        top: 30px;
+        font-family: 'Times New Roman', Times, serif;
+        background-color: transparent;
+
+    }
+
+    .parent1{
+        display: flex;
+        justify-content:center;
+        align-items: center;
+        column-gap: 40px;
+        a{
+        color: white;
+        text-decoration: none;
+        background-color: transparent;
+        }
+    }
+
+    #order{
+        position: absolute;
+        right: 50px;
+        top: 35px;
+        padding: 10px;
+        border-radius: 40px;
+        border: 1px rgba(255, 255, 255, 0.534) solid;
+        background-color: rgb(237, 38, 38);
+        color: white;
+    }
+
+    #kitchen{
+        position: absolute;
+        right: 150px;
+        top: 35px;
+        padding: 10px;
+        border-radius: 40px;
+        border: 1px rgba(255, 255, 255, 0.534) solid;
+        background-color: black;
+        color: white;
+
+    }
 }
 
 .main{
@@ -10,7 +77,60 @@
     height: 100vh;
     align-content: center;
     text-align: start;
-    background-image: linear-gradient(to bottom, rgba(0,0,0,0.9),rgba(0,0,0,0.7)), url(./knightbyte/Kbimage.jpg);
+    background-image: linear-gradient(to bottom, rgba(0,0,0,0.5),rgba(0,0,0,0.4)), url(./knightbyte/home-hero.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    #mainh4{
+        font-family:fantasy;
+        font-size: 20px;
+        position: absolute;
+        left: 155px;
+        top: 130px;
+        background-color: transparent;
+        color: rgba(208, 83, 118, 0.847);
+    }
+
+    #mainh1{
+        font-family:fantasy;
+        font-size: 100px;
+        position: absolute;
+        left: 155px;
+        top: 160px;
+        background-color: transparent;
+    }
+
+    #mainh2{
+        font-family:fantasy;
+        font-size: 100px;
+        position: absolute;
+        left: 155px;
+        top: 400px;
+        background-color: transparent;
+        color: rgba(222, 74, 131, 0.912);
+    }
+
+    
+
+    p{
+        font-family: 'Times New Roman', Times, serif;
+        position: absolute;
+        left: 155px;
+        top: 550px;
+        background-color: transparent;
+    }
+
+    button{
+        position: absolute;
+        left: 155px;
+        top: 625px;
+        padding: 20px;
+        border-radius: 40px;
+        background-color: rgb(203, 59, 109);
+        color: white;
+        border: 1px rgba(255, 255, 255, 0.534) solid;
+    }
 }
 
 .image{
@@ -26,17 +146,24 @@
 
     #h4{
         font-size: 15px;
+        background-color: transparent;
     }
 
     #h1{
         font-size: 100px;
+        background-color: transparent;
     }
 
     #h11{
         font-size: 100px;
+        background-color: transparent;
         color: rgb(184, 22, 60);
     }
 
+    #p{
+        font-size: 20px;
+        background-color: transparent;
+    }
 
 }
 
