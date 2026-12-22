@@ -133,15 +133,111 @@ nav{
     }
 }
 
+.section2{
+    height: 50vh;
+    color: white;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    #section1{
+        font-family: fantasy;
+        font-size: 30px;
+        color: rgb(213, 47, 94);
+        background-color: transparent;
+        position: absolute;
+        left: 155px;
+        top: 850px;
+    }
+
+    #section2{
+        font-family: fantasy;
+        font-size: 50px;
+        background-color: transparent;
+        position: absolute;
+        left: 155px;
+        top: 890px;
+    }
+    p{
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 25px;
+        position: absolute;
+        color: white;
+        background-color: transparent;
+        top: 950px;
+    }
+}
+
+.section22{
+    height: 50vh;
+    color: white;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 30px;
+    line-height: 20px;
+
+    .section222{
+        height: 250px;
+        width: 200px;
+        padding-top: 20px;
+        padding-left: 20px;
+        align-content: top;
+        text-align:start;
+        border-radius: 5%;
+        background: linear-gradient(to bottom,rgba(170, 0, 255, 0.529),rgba(119, 0, 255, 0.223));
+    }
+        
+    .h1{
+        background-color: transparent;
+        padding-top:80px ;
+        font-size: 20px;
+    }
+
+    .p{
+        background-color: transparent;
+        padding-top:20px ;
+        font-size: 15px;
+    }
+}
+
+.section3{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    color: white;
+
+    .section31{
+        display: flex;
+        justify-content: center;
+        align-content: center;
+       img[alt="section3.1"] {
+        height: 400px;
+        width: 350px;
+       }
+
+       .section311{
+          display: flex;
+          justify-content: center;
+          align-content: center;
+       }
+    }
+}
+
+
+
 .image{
     color: white;
     align-content: center;
     text-align: center;
     height: 100vh;
     line-height: 90px;
-    background-image:linear-gradient(to bottom, rgba(0,0,0,0.9),rgba(0,0,0,0.7)), url(./knightbyte/Kbimage.jpg) ;
+    background-image:linear-gradient(to bottom, rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url(./knightbyte/Kbimage.jpg) ;
     background-position: center ;
-    background-size:cover ;
+    background-size: cover ;
     background-repeat: no-repeat ;
 
     #h4{
@@ -183,3 +279,4 @@ nav{
         }
     }
 }
+

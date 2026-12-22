@@ -1,0 +1,15 @@
+.main h1{
+    background-color: red;
+}
+
+.main1>h1{
+    background-color: green;
+}
+
+.main2+h1{ 
+    background-color: blueviolet;
+}
+
+.main3~h1{ 
+    background-color: blueviolet;
+}
